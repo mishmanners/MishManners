@@ -43,9 +43,10 @@ Previously known as Michelle "MishManners" Mannering, I'm now Michelle "MishMann
 <a href="" target="blank"><img align="center" src="https://github.com/mishmanners/MishManners/blob/master/Game%20Icons/Switch.png" height="30" alt="Switch logo"/></a>
 <a href="" target="blank"><img align="center" src="https://github.com/mishmanners/MishManners/blob/master/Game%20Icons/arena.png" height="30" alt="MTG Arena logo"/></a>
 
-### I'm listening to:
+<!-- ### I'm listening to:
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=22a52oj3e5hnylnh2ua2e6loy&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&bar_color=2ecbff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+-->
 
 ### Pins:
 [![An image of @mishmanners's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/mishmanners)](https://holopin.io/@mishmanners)
