@@ -67,7 +67,7 @@ Previously known as Michelle "MishManners" Mannering, I'm now Michelle "MishMann
 
 <img align="right" width="150" height="150" src="https://github.com/MishManners/MishManners/blob/master/My-OctocatsShortest.gif" alt="gif of the various My Octocats I've created"></a>
 ### Some Fun Facts about me:
-I've founded a few companies in the past :zap: I love playing video games and you'll find me playing games on my [Twitch Channel](http://twitch.tv/MishManners) and live coding! I'm super into sports, including lots of outdoor adventures like hiking, snowboarding, and wakeboarding. You might run into me at an event, so make sure you follow my socials for all the updates. For a super quick live response, jump into my Twitch chat during a live stream. Or DM me on Instagram or Twitter.
+I've founded a few companies in the past :zap: I love playing video games and I don't stream much on Twitch anymore because I'm too busy going to heaps of events and meetups. If you want to catch me at an event or meetup, follow me on [Instagram](https://www.instagram.com/mishmanners/) or [LinkedIn](https://www.linkedin.com/in/mishmanners/). I'm super into sports, including lots of outdoor adventures like hiking, snowboarding, and wakeboarding.
 
 ## GitHub Stats
 
