@@ -99,19 +99,19 @@ As for the charts :pie:, if you like my A++ stats, then you can make your own by
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=MishManners&theme=jolly" width="700">
 
-My GitHub 2024 Skyline
+My GitHub 2025 Skyline
 ```
-  ╻
- ╻░                   ╻   ┃     ╻      ╻
- ░░╻                 ╻▒   ▓╻  ╻┃░ ╻ ╻╻ ░
- ░▒░╻ ╻╻    ╻  ╻ ╻╻ ╻░░ ╻╻▓░╻╻░░░╻░╻░░╻░╻ ┃        ╻
- ░░░░╻░░   ╻░  ░ ░░╻░░░╻░░▓▓░░░░░▒▒▒░░░░░╻▒  ╻ ╻╻ ┃░
-╻░░░░░░░╻  ░░╻╻░╻░░░░░░░░░░░░░░░░░░░░░░░░░░╻ ░ ░░╻░░
-░░░▓░░▓▒░ ░░░░░░░░░░░░░░░░░▓░░░░░░░░░░░░░░░░░░ ░░░░░
+        ╻
+ ╻     ╻░  ╻╻╻╻  ╻              ╻    ╻       ╻  ╽╻╻
+ ░╻╻   ░░╻╻░░░░ ╻░       ╻ ╻ ╻  ░╻   ░     ╻ ░╻╻░░░
+ ░░░ ╻╻░░░░░░░░╻░░╻╻ ╻ ╻╻░┃░╻░  ░░╻ ╻░╻   ╻░╻▒░░░░░
+ ░▓░╻░░░░░░░▒░░░░▒░░ ░╻░░░░░░░╻╻░░░╻░░░╻ ╽▒░░░░░░░░╻
+ ░░░░░░░░░░░░░░░░░░░┃░░░░░░░░░░░░░░░░░░░ ░░░░░░▒░▒░░╻
+░░░░░░░░░▒░░░░░░░░░░░░░░░░░░░░░▒░░░░░░░░░░▓░░░░░░░░░░
 ```
 
 You can get yours at:
-`gh skyline --year 2024` once you've installed GitHub CLI and the github/skyline extension in your terminal.
+`gh skyline --year 2025` once you've installed [GitHub CLI](https://cli.github.com/) and the [github/skyline extension](https://github.com/github/gh-skyline) in your terminal.
 
 <!--
  
